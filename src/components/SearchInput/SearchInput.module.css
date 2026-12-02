@@ -1,0 +1,52 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.input {
+  width: 0;
+  min-width: 0;
+  padding: 10px 0;
+  border: none;
+  border-bottom: 1px solid var(--accent);
+  outline: none;
+  background: transparent;
+  color: var(--text);
+  font-size: 13px;
+  opacity: 0;
+  transition:
+    width 0.3s ease,
+    opacity 0.2s ease;
+}
+
+.container:hover .input,
+.container:focus-within .input {
+  width: 220px;
+  opacity: 1;
+}
+
+.button:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 480px) {
+  .container:hover .input,
+  .container:focus-within .input {
+    width: min(140px, calc(100vw - 160px));
+  }
+}

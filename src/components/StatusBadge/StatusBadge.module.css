@@ -1,0 +1,29 @@
+.status {
+  display: inline-block;
+  padding: 6px 10px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.running {
+  color: var(--blue);
+  background: #edf1f4;
+}
+
+.queued {
+  color: var(--yellow);
+  background: #f7f0e3;
+}
+
+.succeeded {
+  color: var(--green);
+  background: #eaf3ed;
+}
+
+.failed {
+  color: var(--red);
+  background: #f7ebea;
+}

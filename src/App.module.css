@@ -1,0 +1,144 @@
+.app {
+  min-height: 100vh;
+}
+
+.dashboard {
+  max-width: 1000px;
+  margin: 48px auto;
+  padding: 0 24px;
+}
+
+.title {
+  margin: 0 0 28px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.loading {
+  text-align: center;
+  margin-top: 80px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.empty {
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--muted);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.error {
+  margin-top: 60px;
+  padding: 32px;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.error p {
+  color: var(--red);
+  margin-bottom: 20px;
+}
+
+.error button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.error button:hover {
+  background: var(--accent2);
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.tableWrapper {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.desktopView {
+  display: block;
+}
+
+.mobileView {
+  display: none;
+}
+
+.mobileFilters {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .desktopView {
+    display: none;
+  }
+
+  .mobileView {
+    display: block;
+  }
+
+  .dashboard {
+    margin: 28px auto;
+    padding: 0 16px;
+  }
+
+  .title {
+    font-size: 27px;
+  }
+
+  .toolbar {
+    align-items: center;
+  }
+
+  .mobileFilters {
+    display: block;
+  }
+
+  .toolbar > :first-child {
+    display: none;
+  }
+
+  .toolbar > :first-child {
+    display: none;
+  }
+
+  .mobileFilters {
+    display: flex;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 650px) {
+  .toolbar {
+    flex-wrap: wrap;
+    align-items: stretch;
+  }
+
+  .mobileFilters {
+    width: 100%;
+    order: 2;
+  }
+
+  .toolbar > :last-child {
+    order: 1;
+    margin-left: auto;
+  }
+}

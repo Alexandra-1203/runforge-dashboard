@@ -1,0 +1,66 @@
+.card {
+  padding: 24px;
+  margin-bottom: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.name,
+.status,
+.line,
+.lineShort {
+  border-radius: 5px;
+  background: var(--surface3);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.name {
+  width: 220px;
+  height: 24px;
+}
+
+.status {
+  width: 90px;
+  height: 26px;
+}
+
+.line {
+  width: 65%;
+  height: 13px;
+  margin-bottom: 14px;
+}
+
+.lineShort {
+  width: 40%;
+  height: 13px;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .card {
+    padding: 18px;
+  }
+
+  .name {
+    width: 55%;
+  }
+}
